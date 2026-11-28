@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Jianhua Mei</title>
+<meta name="description" content="Research papers by Jianhua Mei: job market paper, publications, working papers, and work in progress.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F7F6; --ink:#17211E; --muted:#58655F; --rule:#D3DBD7; --accent:#0A6457; --wash:#E9EEEC;
+  --serif:"STIX Two Text","STIX Two","Cambria","Times New Roman",Times,serif;
+  --sans:"Instrument Sans","Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#121816; --ink:#E4EAE7; --muted:#9AA7A1; --rule:#2B3531; --accent:#6CC5B3; --wash:#1A2320;
+    color-scheme:dark;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--serif); font-size:1.125rem; line-height:1.62;
+  text-rendering:optimizeLegibility;
+}
+a{color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px}
+.wrap{max-width:64rem; margin:0 auto; padding:0 1.5rem}
+
+/* header */
+.site-head{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:.5rem 1.5rem;
+  padding:1.75rem 0 1.25rem; border-bottom:1px solid var(--rule); font-family:var(--sans)}
+.site-name{font-family:var(--serif); font-size:1.25rem; font-weight:600; color:var(--ink); text-decoration:none}
+.site-nav{display:flex; gap:1.75rem; margin-left:auto; font-size:.95rem}
+.site-nav a{color:var(--muted); text-decoration:none; padding:.25rem 0; border-bottom:2px solid transparent}
+.site-nav a:hover{color:var(--ink)}
+.site-nav a[aria-current="page"]{color:var(--ink); border-bottom-color:var(--accent)}
+
+/* home */
+.intro{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4rem; align-items:start; padding:4.5rem 0 3rem}
+.intro h1{font-size:clamp(2.6rem,6vw,4rem); line-height:1.05; font-weight:500; letter-spacing:-.015em; margin:0 0 1.75rem}
+.lede{font-size:1.4rem; line-height:1.45; margin:0 0 1.25rem; max-width:30ch}
+.intro p{margin:0 0 1.1rem; max-width:34rem}
+.market{color:var(--muted); font-style:italic}
+.portrait{display:block; width:14rem; max-width:100%; height:auto; border-radius:4px; justify-self:end}
+.facts{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2.5rem; border-top:1px solid var(--rule); padding:2.25rem 0 4rem}
+.facts h2{font-family:var(--sans); font-size:.9rem; font-weight:600; color:var(--muted); margin:0 0 .75rem}
+.facts ul{list-style:none; margin:0; padding:0}
+.facts li{margin:0 0 .2rem}
+.facts address{font-style:normal}
+.facts .addr{color:var(--muted); font-size:1rem; margin-top:.5rem; line-height:1.5}
+
+/* research */
+.page-title{font-size:clamp(2.2rem,5vw,3rem); line-height:1.1; font-weight:500; letter-spacing:-.01em; margin:3.5rem 0 1rem}
+.group{display:grid; grid-template-columns:11rem minmax(0,42rem); gap:1.5rem 2.5rem; padding:2.25rem 0; border-top:1px solid var(--rule)}
+.group:first-of-type{border-top:0}
+.group > h2{font-family:var(--sans); font-size:.95rem; font-weight:600; color:var(--muted); margin:.3rem 0 0; line-height:1.4}
+.paper + .paper{margin-top:2.25rem}
+.paper h3{font-size:1.3rem; line-height:1.3; font-weight:600; margin:0 0 .4rem; text-wrap:balance}
+.paper h3 a{color:var(--ink); text-decoration-color:var(--rule)}
+.paper h3 a:hover{color:var(--accent); text-decoration-color:currentColor}
+.byline{margin:0; color:var(--ink)}
+.status{margin:.1rem 0 0; color:var(--muted); font-size:1.02rem}
+.status cite{font-style:italic}
+details{margin-top:.75rem}
+summary{display:inline-flex; align-items:center; gap:.5rem; cursor:pointer; list-style:none;
+  font-family:var(--sans); font-size:.9rem; font-weight:500; color:var(--accent);
+  padding:.3rem .75rem .3rem .6rem; border:1px solid var(--rule); border-radius:999px; user-select:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+"; display:inline-block; width:.8em; text-align:center; font-size:1.05rem; line-height:1}
+details[open] > summary::before{content:"\2212"}
+summary:hover{border-color:var(--accent)}
+details[open] > summary{background:var(--wash)}
+.abstract{margin:.9rem 0 0; padding:.1rem 0 .1rem 1.1rem; border-left:2px solid var(--accent);
+  font-size:1.03rem; line-height:1.6;}
+.abstract p{margin:0}
+@media (prefers-reduced-motion:no-preference){
+  @supports (interpolate-size:allow-keywords){
+    :root{interpolate-size:allow-keywords}
+    details::details-content{block-size:0; overflow:clip; transition:block-size .28s ease, content-visibility .28s allow-discrete}
+    details[open]::details-content{block-size:auto}
+  }
+}
+
+/* teaching */
+.page-lede{font-size:1.2rem; line-height:1.5; margin:0 0 1.5rem; max-width:40rem}
+.courses{list-style:none; margin:0; padding:0}
+.courses li{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:.1rem 2rem;
+  padding:.85rem 0; border-top:1px solid var(--rule)}
+.courses li:first-child{border-top:0; padding-top:.2rem}
+.courses .course{font-size:1.2rem; font-weight:600}
+.courses .when{color:var(--muted); font-size:1.02rem; font-variant-numeric:tabular-nums}
+
+/* footer */
+.site-foot{border-top:1px solid var(--rule); padding:1.5rem 0 2.5rem; font-family:var(--sans); font-size:.82rem; color:var(--muted)}
+
+@media (max-width:46rem){
+  body{font-size:1.06rem}
+  .site-nav{gap:1.15rem; font-size:.9rem}
+  .courses li{flex-direction:column; align-items:flex-start}
+  .intro{grid-template-columns:1fr; gap:2rem; padding:2.5rem 0 2.25rem}
+  .portrait{order:-1; width:10rem; justify-self:start}
+  .facts{grid-template-columns:1fr; gap:1.75rem; padding-bottom:3rem}
+  .group{grid-template-columns:1fr; gap:1rem; padding:1.75rem 0}
+  .page-title{margin-top:2.5rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-head">
+    <a class="site-name" href="index.html">Jianhua Mei</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="teaching.html">Teaching</a>
+    </nav>
+  </header>
+  <main>
+    <h1 class="page-title">Research</h1>
+      <section class="group">
+        <h2>Job market paper</h2>
+        <div>
+        <article class="paper">
+          <h3><a href="https://arxiv.org/pdf/2507.22312">Dimension Reduction for Conditional Density Estimation with Applications to High-Dimensional Causal Inference</a></h3>
+          <p class="byline">with Fu Ouyang and Thomas Yang</p>
+          <p class="status">Under review. Preprint: <a href="https://arxiv.org/abs/2507.22312">arXiv:2507.22312</a></p>
+          <details>
+            <summary>Abstract</summary>
+            <div class="abstract"><p>We propose a novel and computationally efficient approach for nonparametric conditional density estimation in high-dimensional settings that achieves dimension reduction without imposing restrictive distributional or functional form assumptions. To uncover the underlying sparsity structure of the data, we develop an innovative conditional dependence measure and a modified cross-validation procedure that enables data-driven variable selection, thereby circumventing the need for subjective threshold selection. We demonstrate the practical utility of our dimension-reduced conditional density estimation by applying it to doubly robust estimators for average treatment effects. Notably, our proposed procedure is able to select relevant variables for nonparametric propensity score estimation and also inherently reduces the dimensionality of outcome regressions through a refined ignorability condition. We evaluate the finite-sample properties of our approach through comprehensive simulation studies and an empirical study on the effects of 401(k) eligibility on savings using SIPP data.</p></div>
+          </details>
+        </article>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Publication</h2>
+        <div>
+        <article class="paper">
+          <h3><a href="https://www.sciencedirect.com/science/article/pii/S0927538X26003513">Market Integration, Ambiguity, and Expected Returns: Evidence from the Stock Connect in China</a></h3>
+          <p class="byline">with Nikolai Sheung-Chi Chow</p>
+          <p class="status"><cite>Pacific-Basin Finance Journal</cite>, 101 (2027), 103404. <a href="https://doi.org/10.1016/j.pacfin.2026.103404">doi:10.1016/j.pacfin.2026.103404</a></p>
+        </article>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Working papers</h2>
+        <div>
+        <article class="paper">
+          <h3>Discovering Sparsity Structure in Nonparametric Regression: An Adaptive Overlapping Group Lasso Approach with Application to Doubly Robust Difference-in-Differences</h3>
+          <p class="byline">with Fu Ouyang and Thomas Yang</p>
+          <details>
+            <summary>Abstract</summary>
+            <div class="abstract"><p>We propose a variable selection procedure for nonparametric regression that avoids imposing restrictive functional form assumptions. Using tensor-product basis expansions to approximate unknown functions, we develop a novel adaptive overlapping group Lasso (AOGLasso) estimator to identify relevant covariates. To address the associated computational challenges, we implement an efficient optimization strategy adapted from the alternating direction method of multipliers (ADMM), combined with a preliminary variable screening step. For a fixed working dimension, we establish selection consistency of AOGLasso. Under stronger moment conditions, we also show that the screening step retains all relevant covariates when the candidate dimension diverges at a polynomial rate. The method is primarily motivated by the need for robust estimation of nuisance parameters in high-dimensional causal inference. We demonstrate its utility within doubly robust difference-in-differences frameworks, where it effectively mitigates the curse of dimensionality while maintaining robustness against functional misspecification. Simulation studies confirm the approach’s finite-sample performance.</p></div>
+          </details>
+        </article>
+        <article class="paper">
+          <h3>Time-Varying Asset Pricing Models with Omitted Factors: Nonparametric Estimation and Testing</h3>
+          <p class="byline">with Thomas Yang and Yonghui Zhang</p>
+          <details>
+            <summary>Abstract</summary>
+            <div class="abstract"><p>We propose a nonparametric three-pass estimator for time-varying factor risk premia that is robust to omitted factors in asset pricing models. This feature is particularly important in modern asset pricing, given the high-dimensional factor zoo and the time-varying nature of risk premia. We demonstrate the usefulness of this framework by taming the factor zoo in a time-varying manner. Simulation studies show strong finite-sample performance of our estimator. In our empirical application, we uncover a dynamic factor zoo, where many factors exhibit significant risk premia only in specific market regimes. Our framework provides new insights into time-varying financial markets and offers a practical tool for dynamically managing the factor zoo.</p></div>
+          </details>
+        </article>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Work in progress</h2>
+        <div>
+        <article class="paper">
+          <h3>Dependence-Based Dimension Reduction for Large Sample Sizes</h3>
+          <p class="byline">with Fu Ouyang and Thomas Yang</p>
+        </article>
+        <article class="paper">
+          <h3>Let the Data Speak: A Data-Driven Approach for Heterogeneous Treatment Effects and Parallel Trends Conditions</h3>
+          <p class="byline">with Sen Xue, Thomas Yang, and Fangzhou Yu</p>
+        </article>
+        </div>
+      </section>
+
+  </main>
+  <footer class="site-foot">Last updated November 2026</footer>
+</div>
+</body>
+</html>
